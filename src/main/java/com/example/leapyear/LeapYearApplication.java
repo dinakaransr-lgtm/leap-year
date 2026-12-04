@@ -23,7 +23,7 @@ public class LeapYearApplication {
                 return;
             }
             int year = scanner.nextInt();
-            System.out.println(year + (year % 4 == 0 ? " is a leap year." : " is not a leap year."));
+            System.out.println(year + (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0) ? " is a leap year." : " is not a leap year."));
         };
     }
 }
