@@ -17,6 +17,7 @@ public class LeapYearApplication {
     CommandLineRunner checkYear() {
         return args -> {
             Scanner scanner = new Scanner(System.in);
+            System.out.println("Hello World");
             System.out.print("Enter a year: ");
             if (!scanner.hasNextInt()) {
                 System.out.println("Please enter a valid whole-number year.");
